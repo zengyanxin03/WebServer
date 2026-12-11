@@ -5,8 +5,7 @@
 ### 压力测试
 
 在关闭日志后，使用Webbench对服务器进行压力测试，对listenfd和connfd分别采用LT和ET模式，测试上万的并发连接，如图是测试结果。
-
-
+<img width="1802" height="658" alt="image" src="https://github.com/user-attachments/assets/29f65ce6-ee0a-44d6-9b4b-4eb67d44424e" />
 
 ### 快速运行
 
@@ -74,4 +73,5 @@ ip:9007
 ```
 
 ### 代码统计
+<img width="1132" height="522" alt="image" src="https://github.com/user-attachments/assets/92817685-3af9-46c4-bccf-7c499cf98fe8" />
 
