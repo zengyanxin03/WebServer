@@ -72,6 +72,11 @@ sh ./build.sh
 ip:9007
 ```
 
+登录用户名：user
+
+密码：1234
+
 ### 代码统计
+
 <img width="1132" height="522" alt="image" src="https://github.com/user-attachments/assets/92817685-3af9-46c4-bccf-7c499cf98fe8" />
 
